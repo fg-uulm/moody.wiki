@@ -1,0 +1,3 @@
+- Login via ssh
+- Use `raspi-config` to enable camera interface
+- `sudo apt-get install motion -y` for motion software package
