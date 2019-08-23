@@ -2,3 +2,13 @@
 - Use `raspi-config` to enable camera interface
 - `sudo apt-get install motion -y` for motion software package
 - Edit /etc/motion.conf accordingly
+
+Not only camera anymore, documenting all steps taken on the pi from here on:
+
+- `sudo apt-get install nodejs npm node-semver` (node.js, npm, semantic versioning)
+
+- `npm install --save gphoto2` (gphoto2 for particular node project)
+
+- `sudo apt-get install mumble-server` (Mumble voice server)
+- `sudo apt-get install ola` (OLA light control server)
+
