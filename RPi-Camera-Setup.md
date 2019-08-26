@@ -15,3 +15,5 @@ Not only camera anymore, documenting all steps taken on the pi from here on:
 - `sudo npm install pm2 -g` (PM2 process manager, because PM2 always makes life easier)
 
 - `sudo apt-get install python3-pip`
+
+- `pip3 install instax-api`
