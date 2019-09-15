@@ -23,3 +23,5 @@ Not only camera anymore, documenting all steps taken on the pi from here on:
 Audio-Jack-Experiments (mumble is not suitable)
 
 - `sudo apt-get --no-install-recommends install jackd2`
+
+- `echo -n performance | sudo tee /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor` (disables CPU clock scaling)
