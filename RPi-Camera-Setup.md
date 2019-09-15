@@ -19,3 +19,7 @@ Not only camera anymore, documenting all steps taken on the pi from here on:
 - `sudo apt-get install python3-pip`
 
 - `pip3 install instax-api`
+
+Audio-Jack-Experiments (mumble is not suitable)
+
+- `sudo apt-get --no-install-recommends install jackd2`
