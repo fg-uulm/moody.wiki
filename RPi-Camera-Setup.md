@@ -3,7 +3,7 @@
 - `sudo apt-get install motion -y` for motion software package
 - Edit /etc/motion.conf accordingly
 
-Not only camera anymore, documenting all steps taken on the pi from here on:
+# Not only camera anymore, documenting all steps taken on the pi from here on:
 
 - `sudo apt-get install nodejs npm node-semver` (node.js, npm, semantic versioning)
 
@@ -20,7 +20,7 @@ Not only camera anymore, documenting all steps taken on the pi from here on:
 
 - `pip3 install instax-api`
 
-Audio-Jack-Experiments (mumble is not suitable)
+# Audio-Jack-Experiments (mumble is not suitable)
 
 - `sudo apt-get --no-install-recommends install jackd2`
 
